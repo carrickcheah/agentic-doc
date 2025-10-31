@@ -116,20 +116,10 @@ processor = AutoProcessor.from_pretrained("./checkpoint/lfm2_finetuned")
 ```
 
 
-## Conclusion
+## Final throught 
 
-**Cost Optimization Strategy**: Fine-tuning open-source models eliminates API costs while maintaining high accuracy. The LFM2-VL-1.6B model, when trained on clean data with proper prompts and sufficient samples (200+ documents), achieves 95%+ accuracy. 
+caling training data and implementing RAG enables open-source models to exceed proprietary model performance. This combination is perfectly suited for enterprise deployments where privacy, speed, and cost optimization are critical requirements.
 
-**Architecture Benefits**:
-- Document Agent (LFM2-VL) focuses solely on visual extraction - a single, well-defined task
-- Database Agent (Claude Haiku) handles complex multi-step workflows, business logic, and database operations
-- This separation allows each agent to excel at its specialized role
-
-**Key Success Factors**:
-1. **Clean Training Data**: Manual annotations to generate training examples, not base model outputs
-2. **Sufficient Training**: More diverse samples across document types, 8-10 epochs for convergence
-3. **Prompt Engineering**: Clear, structured prompts with JSON schema examples
-4. **Agent Specialization**: Vision model for extraction only, LLM agent for complex reasoning
 
 ## Watch the demo
 
