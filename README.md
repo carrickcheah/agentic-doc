@@ -1,6 +1,10 @@
 # Agentic Document Extraction
 
-Bulk document processing with vision models and database operations.
+## Introduction
+
+Bulk document processing service using vision models and agentic workflows to extract and store data from invoices, purchase orders, and business documents. This system combines fine-tuned open-source vision models with Claude-powered agents to automate invoice processing at zero API cost.
+
+![Document Processing Workflow](image.png)
 
 ## Agent Architecture
 
@@ -26,13 +30,11 @@ Bulk document processing with vision models and database operations.
 - 70% labor cost reduction
 - Eliminates peak load bottlenecks
 
+## Watch the demo
 
-## Workflow
-
-![Document Processing Workflow](image.png)
-
-Bulk document processing service using vision models and agentic workflows to extract and store data from invoices, purchase orders, and business documents.
-
+<a href="https://www.youtube.com/watch?v=ElJkoexTEBk">
+  <img src="https://img.youtube.com/vi/ElJkoexTEBk/maxresdefault.jpg" alt="Agentic Document Processing Demo" width="50%" />
+</a>
 
 ## Model Comparison
 
@@ -122,7 +124,7 @@ processor = AutoProcessor.from_pretrained("./checkpoint/lfm2_finetuned")
 
 ## Conclusion
 
-**Cost Optimization Strategy**: Fine-tuning open-source models eliminates API costs while maintaining high accuracy. The LFM2-VL-1.6B model, when trained on clean data with proper prompts and sufficient samples (200+ documents), achieves 95%+ accuracy comparable to Claude Haiku at zero operational cost.
+**Cost Optimization Strategy**: Fine-tuning open-source models eliminates API costs while maintaining high accuracy. The LFM2-VL-1.6B model, when trained on clean data with proper prompts and sufficient samples (200+ documents), achieves 95%+ accuracy. 
 
 **Architecture Benefits**:
 - Document Agent (LFM2-VL) focuses solely on visual extraction - a single, well-defined task
