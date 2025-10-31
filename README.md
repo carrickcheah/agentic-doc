@@ -30,12 +30,6 @@ Bulk document processing service using vision models and agentic workflows to ex
 - 70% labor cost reduction
 - Eliminates peak load bottlenecks
 
-## Watch the demo
-
-<a href="https://www.youtube.com/watch?v=ElJkoexTEBk">
-  <img src="https://img.youtube.com/vi/ElJkoexTEBk/maxresdefault.jpg" alt="Agentic Document Processing Demo" width="50%" />
-</a>
-
 ## Model Comparison
 
 **Claude Haiku vs LFM2-VL-1.6B (Before Fine-tuning)**
@@ -137,3 +131,8 @@ processor = AutoProcessor.from_pretrained("./checkpoint/lfm2_finetuned")
 3. **Prompt Engineering**: Clear, structured prompts with JSON schema examples
 4. **Agent Specialization**: Vision model for extraction only, LLM agent for complex reasoning
 
+## Watch the demo
+
+<a href="https://www.youtube.com/watch?v=ElJkoexTEBk">
+  <img src="https://img.youtube.com/vi/ElJkoexTEBk/maxresdefault.jpg" alt="Agentic Document Processing Demo" width="50%" />
+</a>
