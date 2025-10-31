@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  ai-doc-processing:
+    build:
+      context: ..
+      dockerfile: docker-compose/Dockerfile
+    container_name: ai-doc-processing
+    ports:
+      - "8004:8004"
+    env_file:
+      - ../processing_service/.env
+    environment:
+      - DB_HOST=host.docker.internal
+      - PORT=8004
+    volumes:
+      - ../skills:/app/skills:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8004/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

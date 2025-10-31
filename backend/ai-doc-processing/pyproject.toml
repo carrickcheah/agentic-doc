@@ -1,0 +1,55 @@
+[project]
+name = "document-processing-service"
+version = "0.1.0"
+description = "Microservice for bulk document processing with Claude Agent SDK"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.12",
+    "claude-agent-sdk>=0.0.70",
+    "anthropic>=0.39.0",
+    "pymysql>=1.1.1",
+    "cryptography>=43.0.3",
+    "python-dotenv>=1.0.1",
+    "pdf2image>=1.17.0",
+    "pillow>=12.0.0",
+    "mcp>=1.1.2",
+    "aiomysql>=0.2.0",
+    "boto3>=1.40.59",
+    "transformers>=4.57.1",
+    "torch>=2.9.0",
+    "accelerate>=1.11.0",
+    "pytesseract>=0.3.13",
+    "pypdf2>=3.0.1",
+    "torchvision>=0.24.0",
+    "jinja2>=3.1.6",
+    "weasyprint>=66.0",
+    "modal>=1.2.1",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "pytest-cov>=6.0.0",
+    "pytest-mock>=3.14.0",
+    "reportlab>=4.2.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["processing_service"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+test = [
+    "pillow>=12.0.0",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+    "pytest-cov>=7.0.0",
+    "pytest-mock>=3.15.1",
+    "reportlab>=4.4.4",
+]

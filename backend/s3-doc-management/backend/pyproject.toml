@@ -1,0 +1,20 @@
+[project]
+name = "s3-doc-management"
+version = "0.1.0"
+description = "S3 document management service for AI Admin"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "boto3>=1.35.0",
+    "python-multipart>=0.0.12",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
