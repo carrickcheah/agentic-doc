@@ -118,7 +118,7 @@ processor = AutoProcessor.from_pretrained("./checkpoint/lfm2_finetuned")
 
 ## Final throught 
 
-caling training data and implementing RAG enables open-source models to exceed proprietary model performance. This combination is perfectly suited for enterprise deployments where privacy, speed, and cost optimization are critical requirements.
+Caling training data and implementing RAG enables open-source models to exceed proprietary model performance. This combination is perfectly suited for enterprise deployments where Privacy, Speed(inference), and low cost are critical requirements.
 
 
 ## Watch the demo
