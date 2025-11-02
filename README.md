@@ -1,4 +1,4 @@
-# Agentic Document Extraction - Vision Model Fine-Tuning Tutorial for Beginners
+# Agentic Document Extraction - Vision Model Fine-Tuning 
 
 > **📊 Learn how to replace proprietary API with a fine-tuned open-source vision model at $0 cost!** 
 
