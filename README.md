@@ -4,11 +4,12 @@
 
 ## Watch the demo
 
-<a href="https://youtu.be/coP9X7HH9H4" target="_blank">
-  <img src="https://img.youtube.com/vi/coP9X7HH9H4/maxresdefault.jpg" alt="Agentic Document Processing Demo" width="50%" />
-</a>
-
-*Click to watch the demo (opens in new tab)*
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=coP9X7HH9H4">
+    <img src="https://img.youtube.com/vi/coP9X7HH9H4/maxresdefault.jpg" alt="Watch Demo" width="60%">
+  </a>
+  <p><em>▶️ Click to watch on YouTube</em></p>
+</div>
 
 ## Table of Contents
 1. [What is This Project?](#what-is-this-project)
